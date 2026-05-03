@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtConstrukt - Строительство и Дизайн</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконки Font Awesome для кнопок соцсетей -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Шапка сайта (Header) -->
+    <header>
+        <div class="container">
+            <h1 class="logo">ArtConstrukt</h1>
+            <nav class="menu">
+                <a href="#services">Услуги</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер (Hero Section) -->
+    <section class="hero">
+        <div class="container">
+            <h1>Искусство Строительства</h1>
+            <p>Создаем пространства, в которые влюбляются с первого взгляда. От идеи до воплощения.</p>
+            <a href="#contacts" class="btn main-btn">Получить консультацию</a>
+        </div>
+    </section>
+
+    <!-- Блок преимуществ (Почему мы?) -->
+    <section class="advantages">
+        <div class="container">
+            <h2>Почему выбирают ArtConstrukt?</h2>
+            <div class="advantages-grid">
+                <div class="adv-card">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <h3>Прозрачное ценообразование</h3>
+                    <p>Фиксируем стоимость в договоре. Никаких скрытых платежей и сюрпризов.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <h3>Соблюдение сроков</h3>
+                    <p>Строгое планирование работ позволяет сдавать объекты вовремя.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <h3>Гарантия качества</h3>
+                    <p>Используем сертифицированные материалы и даем гарантию на все работы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок услуг -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://placehold.co/300x200/FFD700/000000?text=Дизайн+проекты" alt="Дизайн-проекты">
+                    <h3>Дизайн-проекты</h3>
+                    <p>Разработка уникальных дизайн-проектов интерьера и экстерьера любой сложности.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://placehold.co/300x200/87CEEB/000000?text=Капитальный+ремонт" alt="Капитальный ремонт">
+                    <h3>Капитальный ремонт</h3>
+                    <p>Полный цикл работ: от демонтажа до финишной отделки "под ключ".</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://placehold.co/300x200/98FB98/000000?text=Отделка+и+декор" alt="Отделка и декор">
+                    <h3>Отделка и декор</h3>
+                    <p>Качественная укладка плитки, покраска, монтаж декоративных элементов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Наши проекты</h2>
+            <div class="portfolio-grid">
+                <img src="https://placehold.co/600x450/D3D3D3/FFFFFF?text=Проект+1" alt="Проект 1" class="portfolio-img">
+                <img src="https://placehold.co/600x450/D3D3D3/FFFFFF?text=Проект+2" alt="Проект 2" class="portfolio-img">
+                <img src="https://placehold.co/600x450/D3D3D3/FFFFFF?text=Проект+3" alt="Проект 3" class="portfolio-img">
+                <img src="https://placehold.co/600x450/D3D3D3/FFFFFF?text=Проект+4" alt="Проект 4" class="portfolio-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2>Отзывы клиентов</h2>
+            <div class="review-slider">
+                <div class="review-card active">
+                    <p>"Работа с ArtConstrukt превзошла ожидания. Внимание к деталям и безупречное исполнение!"</p>
+                    <span>- Алексей К., г. Москва</span>
+                </div>
+                <div class="review-card">
+                    <p>"Спасибо за реализацию нашей мечты! Теперь у нас самый красивый дом в районе."</p>
+                    <span>- Елена В., г. Санкт-Петербург</span>
+                </div>
+                <div class="review-card">
+                    <p>"Профессионалы своего дела. Все сделано качественно и в срок. Рекомендую!"</p>
+                    <span>- Сергей Л., г. Екатеринбург</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2>Свяжитесь с нами</h2>
+            <form action="#" method="post" class="contact-form">
+                <input type="text" name="name" placeholder="Ваше имя*" required>
+                <input type="email" name="email" placeholder="Ваш email*" required>
+                <textarea name="message" placeholder="Ваше сообщение*" rows="5" required></textarea>
+                <button type="submit" class="btn submit-btn">Отправить заявку</button>
+            </form>
+
+            <aside class="contact-info">
+                <h3>Наши контакты</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Беларусь, Гомельская.обл, г.Добруш</p>
+                <p><i class="fas fa-phone"></i> +7 (996) 922-20-23</p>
+                <p><i class="fas fa-envelope"></i> bondarcukv599@gmail.com</p>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Подвал (Footer) -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 ArtConstrukt. Все права защищены.</p>
+            <nav class="footer-nav">
+                <a href="#">Политика конфиденциальности</a> |
+                <a href="#">Пользовательское соглашение</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
